@@ -96,7 +96,7 @@ history         # view previously executed commands
 **Michael Antony** — Cloud • DevOps • Software Development
 
 - 🌐 Portfolio: [michaelantony-tech.github.io/michael-antony](https://michaelantony-tech.github.io/michael-antony/)
-- 💼 LinkedIn: [linkedin.com/in/michael-a-11a333290](https://www.linkedin.com/in/michael-a-11a333290)
+- 💼 LinkedIn: [linkedin.com/in/michael-antony-11a333290](https://www.linkedin.com/in/michael-antony-11a333290)
 - 🐙 GitHub: [github.com/michaelantony-tech](https://github.com/michaelantony-tech)
 
 ## 📚 Reference
